@@ -41,14 +41,8 @@ exit={{
 {/* card */}
       <div className="relative z-10 flex h-full flex-col items-center justify-center">
      
-        <FloatingCard current={current} viewMode={viewMode}/>
-        {/* <div className="mt-8 w-[130px] h-[25px] border border-white/30 rounded-full flex  items-center justify-between px-3 bg-black/90">
-          <span className="font-mono text-sm">UI</span>
-          <div onClick={()=>{setIsOn(!isOn)}} className={`w-[80px] h-[20px] bg-white/10 mx-3 rounded-full relative cursor-pointer transition-all duration-600 flex items-center`}>
-          <div className={`absolute w-[18px] h-[18px] bg-primary rounded-full transition-transform duration-300${isOn?"translate-x-[60px]" : "translate-x-0"}`}></div>
-          </div>
-          <span className="font-mono text-sm">API</span>
-        </div> */}
+        <FloatingCard current={current}/>
+        
         <div
   onClick={() => setIsOn(!isOn)}
   className="mt-8 w-[130px] h-[25px] border border-white/30 rounded-full flex items-center justify-between px-3 bg-black/90 cursor-pointer select-none"

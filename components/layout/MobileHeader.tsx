@@ -50,7 +50,7 @@ const MobileHeader = () => {
             <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
 
             <div className="max-h-[calc(100dvh-210px)] overflow-y-auto px-6 border-t border-b border-white/30 font-cambon">
-              <Accordion type="multiple" className="w-full">
+              <Accordion  className="w-full">
                 <AccordionItem
                   value="products"
                   className="border-b border-white/30"

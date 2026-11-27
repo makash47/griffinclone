@@ -72,7 +72,7 @@ const UICard = ({ id }: Props) => {
                                             {item.type}
                                         </p>
                                     </div>
-                                    <p className={item.positive ? "text-green-400" : ""}>
+                                    <p>
                                         {item.amount}
                                     </p>
                                 </div>

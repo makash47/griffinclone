@@ -76,7 +76,7 @@ const layers = [
     },
 ];
 
-const LAYER_Y = {
+const LAYER_Y:Record<number, number[]> = {
     0: [-135, -45, 45, 135],
     1: [0, 350, 700, 1050],
     2: [-350, 0, 350, 700],

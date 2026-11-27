@@ -1,7 +1,5 @@
 import { steps } from "./evolution-data";
 import Typewriter from 'typewriter-effect';
-import ProgressRail from "./ProgressLine";
-
 
 type Props = {
   activeStep: number;
@@ -14,7 +12,6 @@ const LeftPanel = ({ activeStep }: Props) => {
     <>
 
 <div className="flex gap-9">
-  {/* <ProgressRail activeStep={activeStep} /> */}
     <div className="flex px-16 mt-70 flex-col">
       <div className="shrink-0">
   
@@ -31,7 +28,7 @@ const LeftPanel = ({ activeStep }: Props) => {
             }}
             onInit={(typewriter) => {
               typewriter
-                .typeString(step.animText) 
+                .typeString(step?.animText ?? "") 
                 .start();
             }}
           />

@@ -1,8 +1,11 @@
 import  Diagram  from "./Diagram"
 import DotGrid from "./DotGrid"
 
+type Props = {
+  activeStep:number,
+}
 
-const RightPanel = ({activeStep}) => {
+const RightPanel = ({activeStep}:{activeStep:number}) => {
   return (
     <div className="relative flex h-full items-center justify-center overflow-hidden">
       <DotGrid/>
