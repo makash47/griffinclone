@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 120 465 310" fill="none">
+  
+  <path fill="#0D0D0C" stroke="#3A3835" stroke-width="1.2" d="m93.564 269.066 218.357-126.068 218.357 126.068-218.357 126.068L93.565 269.066Z" />
+  <path fill="#0D0D0C" stroke="#3A3835" stroke-width="1.2" d="m93.564 269.067 218.357 126.068v16L93.565 285.067v-16Z" />
+  <path fill="#0D0D0C" stroke="#3A3835" stroke-width="1.2" d="m311.922 395.133 218.357-126.068v16L311.922 411.133v-16Z" />
+
+  
+  <path fill="#121211" stroke="#3A3835" stroke-width="1.2" d="m240 232 72-42 135 78v42l-72 42-135-78v-42Z" />
+  <path stroke="#3A3835" stroke-width="1.15" d="m165 269 147-85 147 85-147 85-147-85Z" />
+
+  
+  <text x="0" y="0" fill="#6E6A63" font-family="monospace" font-size="10" letter-spacing="0.14em" transform="matrix(.86603 -.5 .86603 .5 190 272)">
+    GRIFFIN®
+  </text>
+  <text x="0" y="0" fill="#6E6A63" font-family="monospace" font-size="10" letter-spacing="0.14em" transform="matrix(.86603 -.5 .86603 .5 204 280)">
+    PLATFORM
+  </text>
+</svg>
