@@ -33,7 +33,7 @@ const FloatingCard = ({ current }: Props) => {
         transition={{
           duration:0.4,
         }}
-        className="w-[430px] rounded-2xl border border-white/20 bg-[#111]/90 p-4 backdrop-blur"
+        className="w-full max-w-[430px] rounded-2xl border border-white/20 bg-[#111]/90 p-4 backdrop-blur"
       >
         <UICard id={current.id}/>
       </motion.div>

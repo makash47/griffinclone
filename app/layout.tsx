@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.vercel.app"),
+  metadataBase: new URL("https://griffinclonewebpage.vercel.app/"),
   title: {
     default: "Griffin | The bank you can build on",
     template: "%s | Griffin",
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
     title: "Griffin | The bank you can build on",
     description:
       "API-first banking and embedded finance infrastructure. Launch bank accounts, payments, and safeguarding with a single REST API.",
-    url: "https://your-domain.vercel.app",
+    url: "https://griffinclonewebpage.vercel.app/",
     siteName: "Griffin",
     images: [
       {
-        url: "/social.png", // Put a 1200x630px image inside /public/og-image.png
+        url: "/social.png", 
         width: 1200,
         height: 630,
         alt: "Griffin — The bank you can build on",
@@ -63,7 +63,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, cambon.variable, "font-sans", inter.variable)}
     >
-      <body className="min-h-full bg-black flex flex-col">{children}</body>
+      <body className="min-h-full bg-black flex flex-col overflow-x-clip">{children}</body>
     </html>
   );
 }
